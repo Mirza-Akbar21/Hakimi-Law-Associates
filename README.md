@@ -1,7 +1,4 @@
-﻿# Hakimi-Law-Associates
-Premium custom WordPress theme for Hakimi Law Associates: hand-coded, animated and responsive.
-
-# Hakimi Law Associates | Custom WordPress Theme
+﻿# Hakimi Law Associates | Custom WordPress Theme
 
 > **Professional Expertise. Practical Business Solutions.**
 
